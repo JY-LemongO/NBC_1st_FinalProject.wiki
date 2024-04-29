@@ -1,3 +1,5 @@
+# https://github.com/JY-LemongO/NBC_1st_FinalProject/wiki/Null-Reference-Exception-Wiki-Home
+
 Null Reference Exception의 Wiki입니다.
 
 
